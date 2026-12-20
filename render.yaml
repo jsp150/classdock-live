@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: classdock-live
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: "node server.mjs"
+    healthCheckPath: "/healthz"
+    autoDeploy: true

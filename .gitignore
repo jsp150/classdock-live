@@ -1,0 +1,13 @@
+.private/
+.public-demo/
+*.log
+*.zip
+*.png
+start-classdock.cmd
+start-classdock.ps1
+start-classdock.mjs
+검수결과.md
+UI-검수결과.md
+node_modules/
+.env
+.env.*
